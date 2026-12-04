@@ -1,0 +1,7 @@
+Two months ago, I knew nothing about programming. Today, I can write small Python programs, and this change has taught me more than I expected.
+
+The first lesson was patience. At the beginning, my code failed almost every day. Sometimes the mistake was just a missing colon, but it took me twenty minutes to find it. Instead of getting angry, I learned to read the error message, check my logic step by step, and test one small part at a time. Slowly, I stopped being afraid of the red text on the screen.
+
+The second lesson was how to think. Programming asks you to break a big problem into small, clear steps. When I write a loop to clean up a list, I am not just learning a syntax rule; I am learning how to describe a process so precisely that a machine can follow it. This way of thinking now helps me with math homework and even with planning my week.
+
+Coding is not magic. It is a habit of trying, failing, and improving. Every small success gives me the courage to try something harder, and I believe this habit will stay with me for a long time. That is why I keep practicing every evening.
