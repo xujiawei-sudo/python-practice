@@ -8,7 +8,7 @@ students = [
 ]
 
 # 写文件
-f = open("students2.json", "w", encoding="utf-8")
+f = open("student\s2.json", "w", encoding="utf-8")
 json.dump(students, f, ensure_ascii=False, indent=2)
 f.close()
 print("写完了")
